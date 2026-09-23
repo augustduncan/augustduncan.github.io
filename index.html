@@ -81,7 +81,7 @@
 
         <script src="https://unpkg.com/cursor-effects@latest/dist/browser.js"></script>
 
-        <audio id="my_audio" src="aspects/itemzelda.mp3"></audio>
+        <audio id="my_audio" src="aspects/itemzelda.mp3", allow="autoplay" ></audio>
 
 
         <script>
@@ -94,6 +94,12 @@
             window.onload = function() {
                 document.getElementById("my_audio").play();
             }
+
+            function playSound() {
+                const audio = document.getElementById('my_audio');
+                audio.play();
+            }
+            
         </script>
 
     </head>
@@ -110,8 +116,9 @@
 
         </div>
 
-
+        <a href="#" onclick="playSound()">
         <h1 style = "font-size: 90px; position: absolute; top: 290px; left: 150px; white-space: nowrap;"> august duncan </h1>
+        </a>
         <img src = "aspects/spiral.gif", width = "600px", style="position: absolute; bottom: 0; right: 0;"> 
 
     </header>
@@ -184,15 +191,17 @@
     <img src="aspects/bitmap.png", width = "265px">
     <p> hi! i am a senior at Warren Wilson College, majoring in data science and minoring in math and art. <br><br> 
         i am a blacksmithing crew lead and i'm always busy doing something or other. <br><br> 
-        in my free time i like to sew, bake, be outside, hyperfocus on a random aspect of technology 
-        (recently it has been 3D scanning objects or touchdesigner), be with my girlfriend, 
-        or watch criminal minds with my roommates.</p>
+        in my free time i like to sew, bake, be outside, or hyperfocus on a random aspect of technology 
+        (recently it has been 3D scanning objects or touchdesigner).</p>
     </div>
- 
+
+    <br> <br> <br> <br> 
+
+    <hr style="height: 3px; background-color: white; border: none;">
 
     </main>
 
-    <br> <br> <br> <br> 
+ 
     <div class = "in-line", style = "font-size: 10px; margin-left: 50px;  margin-right: 80px;">
     <p> note. this website was made entirely by me (august duncan (in case u didnt catch that)) with no template! 
         however my mouse source code is from @tholman on github. <br> and shoutout to you for getting to the bottom!
