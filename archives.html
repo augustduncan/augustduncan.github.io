@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>august duncan</title>
+
+    <style>
+        html, body {
+            background-color: black; 
+            color: whitesmoke;
+            cursor: url('aspects/bigger_square.png'), auto;
+            scroll-behavior: smooth;
+        }
+
+        .collage {
+            column-count: 2;
+            column-gap: 10px;
+            max-width: 90%;
+            margin: auto;
+        }
+
+        .collage img,
+        .collage video {
+            width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            display: block;
+            break-inside: avoid;
+        }
+
+        p, ul{
+            font-family:  "Lucida Sans Typewriter", "Lucida Console", monospace;
+            margin-left: 50px;
+            margin-right: 20px;
+            size: 25px;
+            text-align: center
+        }
+
+        ul {
+            display: table;
+            margin: 0 auto;
+            list-style-type: "⭑";
+        }
+
+        li {
+            text-align: left;
+        }
+
+
+    </style>
+
+    <script src="https://unpkg.com/cursor-effects@latest/dist/browser.js"></script>
+    <script>
+        window.addEventListener("load", () => {
+            new cursoreffects.ghostCursor({
+                image: "aspects/bigger_square.png"
+            });
+        });
+    </script>
+</head>
+
+<body>
+
+    <div class="collage">
+        <video controls autoplay muted loop playsinline> 
+            <source src="artimages/archives3.mp4" type="video/mp4">
+        </video>
+        
+        <img src="artimages/archives5.jpeg">
+    
+        <video controls autoplay muted loop playsinline> 
+            <source src="artimages/archives1.mp4" type="video/mp4">
+        </video>
+        
+        <video controls autoplay muted loop playsinline> 
+            <source src="artimages/archives4.mp4" type="video/mp4">
+        </video>
+
+      
+        <img src="artimages/archives11.jpeg">
+
+
+        <video controls autoplay muted loop playsinline> 
+            <source src="artimages/archives2.mp4" type="video/mp4">
+        </video>
+
+        <img src="artimages/archives8.jpeg">
+        <img src="artimages/archives6.jpeg"> 
+        <img src="artimages/archives12.jpeg">
+        <img src="artimages/archives7.jpeg">
+        
+        
+    </div>
+
+    <p> citations of footage – special thanks to the Prelinger archive :  </p>
+
+    <ul>
+        <li> Home movie: 010069: 1960s teenagers at a dance with Florida and home - The Internet Archive, uploaded by A/V Geeks </li>
+        <li> Home Movie: 099848 - The Internet Archive, uploaded by Prelinger Archives Online </li>
+        <li>[Home movie: 098685: 1920s youngsters and family] - The Internet Archive, uploaded by Megan Shaw Prelinger </li>
+        <li>[Home movie: 098687: 1920s teenagers and family] - The Internet Archive, uploaded by Megan Shaw Prelinger </li>
+        <li> Home movie: 170004_002: 1940s California agriculture and Bay Area - The Internet Archive, uploaded by A/V Geeks </li>
+        <li> Home Movie: 011083 - The Internet Archive, uploaded by Prelinger Archives Online </li>
+        <li> Home Movie: 71156: Untitled Collection 6 - The Internet Archive, uploaded by jakej </li>
+    </ul>
+   
+
+</body>
+</html>

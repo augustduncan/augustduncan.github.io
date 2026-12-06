@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
     <meta charset="utf-8">
     <title>august duncan</title>
@@ -13,26 +13,22 @@
         }
 
         .collage {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            grid-auto-rows: 150px;
-            gap: 10px;
-            max-width: 800px;
+            column-count: 2;
+            column-gap: 10px;
+            max-width: 90%;
             margin: auto;
         }
 
         .collage img,
         .collage video {
             width: 100%;
-            height: 100%;
-            object-fit: cover;
+            height: auto;
+            margin-bottom: 10px;
             border-radius: 8px;
             display: block;
+            break-inside: avoid;
         }
 
-        .wide { grid-column: span 2; }
-        .tall { grid-row: span 2; }
-        .big  { grid-column: span 2; grid-row: span 2; }
     </style>
 
     <script src="https://unpkg.com/cursor-effects@latest/dist/browser.js"></script>
@@ -48,17 +44,16 @@
 <body>
 
     <div class="collage">
-        <!-- Added 'muted' and 'loop' so autoplay works in modern browsers -->
-        <video controls autoplay muted loop playsinline class="big"> 
+        <video controls autoplay muted loop playsinline> 
             <source src="artimages/livestream1.mp4" type="video/mp4">
         </video>
         
-        <img src="artimages/livestream2.jpeg" alt="">
-        <img src="artimages/livestream3.jpeg" class="tall" alt="">
-        <img src="artimages/livestream4.jpeg" alt="">
-        <img src="artimages/livestream5.jpeg" class="wide" alt="">
-        <img src="artimages/livestream6.jpeg" alt=""> 
-        <img src="artimages/livestream7.jpeg" alt="">
+        <img src="artimages/livestream10.jpeg">
+        <img src="artimages/livestream3.jpeg">
+        <img src="artimages/livestream4.jpeg">
+        <img src="artimages/livestream5.jpeg">
+        <img src="artimages/livestream6.jpeg"> 
+        <img src="artimages/livestream7.jpeg">
         
         <video controls autoplay muted loop playsinline> 
             <source src="artimages/livestream8.mp4" type="video/mp4">
@@ -68,7 +63,7 @@
             <source src="artimages/livestream9.mp4" type="video/mp4">
         </video>
         
-        <img src="artimages/livestream10.jpeg" alt="">
+        <img src="artimages/livestream2.jpeg">
     </div>
 
 </body>
